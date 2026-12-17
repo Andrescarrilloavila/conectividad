@@ -246,7 +246,8 @@ footer{padding:90px 0 40px;margin-top:110px;border-top:1px solid var(--line)}
 .hero-bot{position:absolute;right:4%;bottom:150px;width:min(400px,32vw);z-index:2;pointer-events:none}
 .hero-bot::before{content:"";position:absolute;inset:0 -10% 10%;border-radius:50%;background:radial-gradient(circle,rgba(247,150,59,.32),transparent 62%);z-index:-1}
 .hero-bot::after{content:"";position:absolute;left:18%;right:18%;bottom:-14px;height:34px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent);z-index:-1}
-.hero-bot img{width:100%;height:auto;display:block;will-change:transform;animation:float 6s ease-in-out infinite;-webkit-mask:url(assets/robot-mask.png) center/100% 100% no-repeat;mask:url(assets/robot-mask.png) center/100% 100% no-repeat;mask-mode:luminance}
+.hero-bot img{width:100%;height:auto;display:block;will-change:transform;animation:float 6s ease-in-out infinite;-webkit-mask:url(assets/robot-mask.png) center/100% 100% no-repeat;mask:url(assets/robot-mask.png) center/100% 100% no-repeat}
+[data-theme="light"] .hero-bot::after{background:radial-gradient(closest-side,rgba(60,40,10,.18),transparent)}
 .paused .pulse,.paused .hero-bot img{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){.pulse,.hero-bot img,.snow i,.track{animation:none!important}}
 @keyframes float{50%{transform:translateY(-14px)}}
@@ -276,7 +277,8 @@ footer{padding:90px 0 40px;margin-top:110px;border-top:1px solid var(--line)}
 @media(max-width:1000px){
   .nav-links,.btn-nav{display:none}.burger{display:block}
   .rail-btn{display:none}.cat-rail{padding-top:92px}
-  .hero-bot{width:150px;right:-6px;bottom:auto;top:0;z-index:1}
+  .hero-bot{position:relative;right:auto;bottom:auto;width:min(210px,52vw);margin:10px auto 0;z-index:1}
+  .hero{min-height:0!important;padding-top:24px!important}
   .fiestas{grid-template-columns:1fr;background-position:70% center}
   .fiestas::before{background:linear-gradient(0deg,rgba(8,8,9,.97) 45%,rgba(8,8,9,.3))}
   .fiestas-text{padding:200px 28px 36px}
